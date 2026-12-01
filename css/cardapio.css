@@ -1,0 +1,716 @@
+/* Estilos gerais */
+* {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff4e5;
+    color: #4B1D54;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho e menu */
+header {
+    background-color: #5B245F;
+    position: relative;
+    z-index: 10;
+    padding-top: 12px;
+    padding-right: 6%;
+    padding-bottom: 12px;
+    padding-left: 6%;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin-top: auto;
+    margin-right: auto;
+    margin-bottom: auto;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.logo-link {
+    text-decoration: none;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.9;
+}
+
+.logo span {
+    color: #fffaf4;
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+}
+
+.logo small {
+    color: #2fae7b;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-align: center;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    padding-top: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    padding-left: 0;
+}
+
+.menu a {
+    color: #fffaf4;
+    position: relative;
+    text-decoration: none;
+    font-family: Poppins, Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #2fae7b;
+}
+
+.menu .ativo {
+    color: #2fae7b;
+}
+
+.menu .ativo::after {
+    background-color: #2fae7b;
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    border-radius: 2px;
+}
+
+/* Cardápio */
+.cardapio-header {
+    text-align: center;
+    padding: 65px 20px 45px;
+    position: relative;
+    overflow: hidden;
+    background: transparent;
+}
+
+.cardapio-header::before {
+    content: "✦";
+    color: #2fae7b;
+    position: absolute;
+    left: 13%;
+    top: 80px;
+    font-size: 32px;
+    transform: rotate(-15deg);
+}
+
+.cardapio-header::after {
+    content: "♡";
+    color: #54205f;
+    position: absolute;
+    right: 12%;
+    bottom: 65px;
+    font-size: 42px;
+    transform: rotate(10deg);
+}
+
+.cardapio-header > span {
+    color: #2fae7b;
+    position: relative;
+    z-index: 1;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 7px;
+    text-transform: uppercase;
+}
+
+.cardapio-header h1 {
+    color: #54205f;
+    position: relative;
+    z-index: 1;
+    margin: 15px 0 10px;
+    font-family: "Playfair Display", serif;
+    font-size: 58px;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+.cardapio-header h1::after {
+    content: "";
+    display: block;
+    width: 100px;
+    height: 5px;
+    margin: 14px auto 25px;
+    background-color: #2fae7b;
+    border-radius: 50%;
+}
+
+.cardapio-header p {
+    color: #887b89;
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 17px;
+    font-weight: 400;
+    letter-spacing: 0.2px;
+}
+
+.cardapio {
+    width: 86%;
+    max-width: 1200px;
+    margin: 0 auto 24px;
+    padding: 0;
+    background: transparent;
+    box-sizing: border-box;
+}
+
+.cardapio h2 {
+    color: #54205f;
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    font-style: italic;
+    text-align: center;
+    margin: 20px 0 10px;
+}
+
+.cardapio p {
+    color: #887b89;
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Ajustes para outras telas */
+@media (max-width: 768px) {
+    .cardapio-header {
+        padding: 50px 15px 35px;
+    }
+
+    .cardapio-header > span {
+        font-size: 11px;
+        letter-spacing: 4px;
+    }
+
+    .cardapio-header h1 {
+        font-size: 38px;
+    }
+
+    .cardapio-header p {
+        font-size: 14px;
+    }
+
+    .cardapio-header::before {
+        left: 5%;
+        top: 35px;
+        font-size: 24px;
+    }
+
+    .cardapio-header::after {
+        right: 5%;
+        bottom: 30px;
+        font-size: 30px;
+    }
+
+    .cardapio {
+        width: 92%;
+        padding-bottom: 0;
+    }
+
+    .cardapio h2 {
+        font-size: 30px;
+    }
+
+}
+
+/* Cardápio */
+.categoria {
+    text-align: center;
+    position: relative;
+    padding-top: 20px;
+    padding-right: 0;
+    padding-bottom: 20px;
+    padding-left: 0;
+    margin-bottom: 35px;
+}
+
+.categoria::before {
+    color: #2fae7b;
+    content: "✦ ✦ ✦";
+    display: block;
+    margin-bottom: 8px;
+    font-size: 12px;
+    letter-spacing: 5px;
+}
+
+.categoria h2 {
+    color: #5B245F;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 8px;
+    margin-left: 0;
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    font-weight: 700;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.categoria-descricao {
+    color: #777777;
+    margin-top: 8px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.produto {
+    background-color: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(75, 23, 101, 0.10);
+    transition: 0.3s ease;
+}
+
+.produto:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(75, 23, 101, 0.18);
+}
+
+.produto-imagem {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.produto-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.produto:hover img {
+    transform: scale(1.06);
+}
+
+.produto-info {
+    padding-top: 22px;
+    padding-right: 22px;
+    padding-bottom: 22px;
+    padding-left: 22px;
+}
+
+.produto-info h3 {
+    color: #5B245F;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.produto-info p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 45px;
+    margin-bottom: 20px;
+}
+
+.produto-final {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Estilos gerais */
+.preco {
+    color: #5B245F;
+    font-size: 21px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Botões */
+.botao {
+    background-color: #5B245F;
+    color: #ffffff;
+    text-decoration: none;
+    padding-top: 10px;
+    padding-right: 16px;
+    padding-bottom: 10px;
+    padding-left: 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.botao:hover {
+    background-color: #2fae7b;
+    transform: translateY(-2px);
+}
+
+/* Rodapé */
+footer {
+    background-color: #35163a;
+    color: #fffaf4;
+    text-align: center;
+    padding-top: 35px;
+    padding-right: 20px;
+    padding-bottom: 35px;
+    padding-left: 20px;
+}
+
+.footer-logo {
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+footer p {
+    color: #d8ccd9;
+    font-size: 14px;
+}
+
+/* Estilos gerais */
+.copyright {
+    margin-top: 20px;
+    font-size: 12px;
+}
+
+.listas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+    margin-top: 18px;
+}
+
+.listas > div {
+    min-width: 0;
+}
+
+.listas h4 {
+    color: #5B245F;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.listas ul {
+    list-style: none;
+}
+
+.listas li, .acompanhamento {
+    color: #4B1D54;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: left;
+    margin: 8px 0;
+}
+
+.listas li {
+    overflow-wrap: anywhere;
+}
+
+/* Cardápio */
+.produto-extra h3 {
+    font-size: 20px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+/* Estilos gerais */
+.acompanhamento {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 8px;
+    margin-right: 0;
+    margin-bottom: 8px;
+    margin-left: 0;
+}
+
+.acompanhamento span {
+    white-space: nowrap;
+}
+
+.acompanhamento i {
+    flex: 1;
+    border-bottom: 2px dotted #000;
+    margin-top: 0;
+    margin-right: 8px;
+    margin-bottom: 0;
+    margin-left: 8px;
+}
+
+.acompanhamento strong {
+    white-space: nowrap;
+}
+
+/* Ajustes para outras telas */
+@media (min-width: 901px) {
+    .produtos .produto-extra {
+        grid-row: 7;
+        width: calc(75% - 6.25px);
+    }
+
+    .produtos .produto-extra:nth-last-of-type(2) {
+        grid-column: 1 / span 2;
+        justify-self: start;
+    }
+
+    .produtos .produto-extra:last-of-type {
+        grid-column: 2 / span 2;
+        justify-self: end;
+    }
+
+}
+
+@media (max-width: 900px) {
+    .produtos {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .cardapio-header {
+        padding-top: 40px;
+        padding-right: 20px;
+        padding-bottom: 30px;
+        padding-left: 20px;
+    }
+
+    .cardapio-header h1 {
+        font-size: 32px;
+    }
+
+    .cardapio-header > span {
+        font-size: 10px;
+        letter-spacing: 4px;
+    }
+
+    .cardapio-header p {
+        font-size: 13px;
+    }
+
+    .cardapio-header::before {
+        left: 5%;
+    }
+
+    .cardapio-header::after {
+        right: 5%;
+    }
+
+    .categoria h2 {
+        font-size: 34px;
+    }
+
+    .categoria-descricao {
+        font-size: 12px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .produto-imagem {
+        height: 230px;
+    }
+
+    .listas {
+        gap: 16px;
+    }
+
+}
+
+@media (max-width: 500px) {
+    .logo span {
+        font-size: 28px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+}
+
+/* Cardápio */
+.cardapio-header {
+    background-image: url("../img/cardapio/cima.png");
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+}
+
+/* Apresentação */
+.moldura-inferior {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+}
+
+/* Ajustes para outras telas */
+@media (max-width: 600px) {
+    .cardapio-header {
+        padding-top: 65px;
+        background-size: 150% auto;
+    }
+
+}
+
+/* Apresentação */
+.moldura-container {
+    overflow: hidden;
+}
+
+.moldura-container .moldura-inferior {
+    margin-top: -8.8vw;
+}
+
+/* Ajustes para outras telas */
+@media (max-width: 360px) {
+    .listas {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Acessibilidade */
+.barra-acessibilidade {
+    position: fixed;
+    top: calc(50% + 56px);
+    right: 10px;
+    z-index: 10000;
+    display: flex;
+    padding: 0;
+    background: transparent;
+}
+
+.botao-contraste {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    padding: 0;
+    border: 1px solid #5b245f;
+    border-radius: 8px;
+    background: #fff4e5;
+    color: #4b1d54;
+    font: 400 28px/1 Arial, sans-serif;
+    cursor: pointer;
+}
+
+.botao-contraste:hover {
+    background: #f2dfb8;
+}
+
+.botao-contraste:focus-visible {
+    outline: 3px solid #4b1d54;
+    outline-offset: 3px;
+}
+
+html.alto-contraste {
+    color-scheme: dark;
+    background: #000;
+}
+
+html.alto-contraste body, html.alto-contraste body *:not([vw], [vw] *) {
+    background-color: #000 !important;
+    background-image: none !important;
+    color: #fff !important;
+    border-color: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+html.alto-contraste body a, html.alto-contraste body a * {
+    color: #ffeb3b !important;
+}
+
+html.alto-contraste body a {
+    text-decoration: underline !important;
+}
+
+html.alto-contraste body :is(button, .botao, .btn-cardapio, .btn-pedido, .btn-whatsapp) {
+    border: 2px solid #ffeb3b !important;
+    color: #ffeb3b !important;
+}
+
+html.alto-contraste body :focus-visible {
+    outline: 3px solid #ffeb3b !important;
+    outline-offset: 3px !important;
+}
+
+html.alto-contraste .menu .ativo {
+    font-weight: 700;
+}
+
+html.alto-contraste .menu .ativo::after {
+    background: #ffeb3b;
+}
+
+html.alto-contraste .moldura-container {
+    display: none;
+}
+
+html.alto-contraste .cardapio-header::before, html.alto-contraste .cardapio-header::after, html.alto-contraste .cardapio-header h1::after, html.alto-contraste .categoria::before {
+    display: none;
+}
+
+.barra-acessibilidade {
+    max-width: calc(100vw - 20px);
+}

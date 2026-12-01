@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="pagina-home">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Maktub Açaí</title>
+        <!-- Fontes -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700&amp;family=Montserrat:wght@400;700;800&amp;display=swap">
+        <link rel="stylesheet" href="css/index.css">
+        <!-- Alto contraste: estilos e comportamento compartilhados. -->
+        <script src="js/alto-contraste.js"></script>
+        
+
+
+    </head>
+    <body>
+        <div class="barra-acessibilidade">
+            <button type="button" id="botao-contraste" class="botao-contraste" aria-label="Alto contraste" title="Ativar alto contraste" aria-pressed="false"> <span aria-hidden="true">◐</span> </button>
+        </div>
+        <!-- MENU -->
+        <header class="header-principal">
+            <nav class="navbar">
+                <a href="index.html" class="logo-link" aria-label="Maktub Açaí - Início"> <div class="logo"> <span>Maktub</span> <small>AÇAÍ</small> </div> </a>
+                <ul class="menu">
+                    <li>
+                        <a href="index.html" class="ativo">Início</a>
+                    </li>
+                    <li>
+                        <a href="sobre.html" class="">Sobre nós</a>
+                    </li>
+                    <li>
+                        <a href="cardapio.html" class="">Cardápio</a>
+                    </li>
+                    <li>
+                        <a href="contato.html" class="">Contatos e localização</a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <!-- HERO (a foto é o background, definido no CSS) -->
+            <section class="hero">
+                <div class="hero-text">
+                    <p class="mini-titulo">MAKTUB AÇAÍ</p>
+                    <h1> Sabor que <strong>conquista,</strong> qualidade que você sente! </h1>
+                    <div class="botoes">
+                        <a href="cardapio.html" class="btn-cardapio">Ver cardápio</a>
+                        <a href="contato.html" class="btn-pedido">Peça agora</a>
+                    </div>
+                </div>
+            </section>
+            <!-- DIFERENCIAIS -->
+            <section class="diferenciais" id="sobre">
+                <div class="diferencial">
+                    <div class="icone">
+                        ♧
+                    </div>
+                    <h3>Ingredientes selecionados</h3>
+                    <p>Açaí de qualidade e ingredientes frescos.</p>
+                </div>
+                <div class="diferencial">
+                    <div class="icone">
+                        ⚡
+                    </div>
+                    <h3>Energia que te anima</h3>
+                    <p>Perfeito para dar um toque especial no seu dia.</p>
+                </div>
+                <div class="diferencial">
+                    <div class="icone">
+                        ♡
+                    </div>
+                    <h3>Feito com amor</h3>
+                    <p>Cada detalhe pensado para você saborear.</p>
+                </div>
+            </section>
+        </main>
+        <!-- FOOTER -->
+        <footer id="contato">
+            <div class="footer-logo">
+                maktub
+            </div>
+            <p>Açaí feito com carinho para você.</p>
+            <p class="copyright">© 2026 Maktub Açaí - todos os direitos reservados</p>
+        </footer>
+        <!-- VLibras - Acessibilidade -->
+        <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+        <script>
+        if (window.VLibras) {
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app',
+            'https://vlibras.gov.br/config/default_logo.json',
+            'random',
+            'R'
+        );
+        }
+    </script>
+    </body>
+</html>
